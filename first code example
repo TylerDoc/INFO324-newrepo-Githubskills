@@ -1,0 +1,4 @@
+print("Hello, World!")
+
+if True:
+    print("It works on my machine.")
