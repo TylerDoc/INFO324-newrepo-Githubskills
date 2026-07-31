@@ -2,3 +2,6 @@ print("Hello, World!")
 
 if True:
     print("It works on my machine.")
+
+print("But if it breaks...")
+print("...I was never here.")
